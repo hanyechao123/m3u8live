@@ -351,7 +351,7 @@ const server = http.createServer(async (req, res) => {
       return;
     }
 
-    let filePath = pathname === '/' ? '/index.html' : pathname;
+    let filePath = pathname === '/' || pathname === '/en' || pathname === '/en/' ? '/index.html' : pathname;
     filePath = decodeURIComponent(filePath);
     const absolutePath = safeJoin(ROOT, filePath);
     if (!absolutePath) {

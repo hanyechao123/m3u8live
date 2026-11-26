@@ -120,3 +120,33 @@ select:focus,
     border-color: var(--site-input-border-focus);
     box-shadow: 0 0 0 3px var(--site-focus-ring);
 }
+
+/* Keep ads separate from content without changing page or iframe layouts. */
+.site-ad {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    margin: 20px 0 24px;
+    padding: 16px 0;
+    border-top: 1px solid var(--site-input-border);
+    border-bottom: 1px solid var(--site-input-border);
+    text-align: center;
+}
+
+.site-ad[hidden] {
+    display: none;
+}
+
+.site-ad-label {
+    display: block;
+    margin-bottom: 10px;
+    color: var(--site-muted);
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+.site-ad-content {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: auto;
+}
